@@ -1,0 +1,94 @@
+.content-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.messages-container {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.mensaje {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 5px;
+  background-color: #f1f1f1;
+}
+
+.mio {
+  background-color: #dcf8c6;
+  text-align: right;
+}
+
+.fecha {
+  font-size: 0.8em;
+  color: gray;
+}
+
+.footer-input {
+  position: sticky;
+  bottom: 0;
+  background-color: #ffffff;
+  padding: 10px;
+  box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.send-button {
+  background-color: #123359;
+  color: white;
+  border-radius: 50%;
+  margin-left: 10px;
+}
+
+.send-button ion-icon {
+  font-size: 24px;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  background-color: #fdfdfd;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  margin: 0;
+  width: 100vw;
+  box-sizing: border-box;
+  z-index: 1000;
+  border-bottom: 1px solid #ddd;
+}
+
+.header h4 {
+  font-weight: bold;
+  color: #123359;
+  font-size: 20px;
+  text-align: center;
+}
+
+.header button {
+  z-index: 2;
+}
+
+.header ion-icon {
+  font-size: 30px;
+  color: #0f3e89;
+}
+
+.message-input {
+  position: sticky;
+  bottom: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.group-info {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  background: none;
+}

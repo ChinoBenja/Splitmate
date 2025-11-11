@@ -1,0 +1,17 @@
+<ion-content>
+  <div class="header">
+    <button class="back-button" (click)="back()">
+      <ion-icon name="chevron-back-outline"></ion-icon>
+    </button>
+    <h4>Historial</h4>
+  </div>
+  <ion-card *ngFor="let aporte of historial" class="historial-item">
+    <div class="historial-info">
+      <h5>{{ aporte.grupoNombre }}</h5>
+    </div>
+    <div class="info-content">
+      <p class="date">{{ aporte.fecha | date: 'shortDate' }}</p>
+      <p class="balance">{{ aporte.cantidad | currency }}</p>
+    </div>
+  </ion-card>
+</ion-content>

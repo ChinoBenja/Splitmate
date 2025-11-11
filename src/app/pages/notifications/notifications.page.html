@@ -1,0 +1,29 @@
+<!--<ion-content [fullscreen]="true">-->
+<!--  <h2>Notificaciones</h2>-->
+<!--  <button (click)="addNotification()">Añadir notificacion</button>-->
+<!--  <ul>-->
+<!--    <li *ngFor="let notification of notifications">-->
+<!--      <h3>Titulo: {{ notification.name }}</h3>-->
+<!--      <p>Mensaje: {{ notification.message }}</p>-->
+<!--      <p>Tipo: {{ notification.type }}</p>-->
+<!--&lt;!&ndash;      <button (click)="markAsRead(notification.id)">Marcar como leída</button>&ndash;&gt;-->
+<!--&lt;!&ndash;      <button (click)="deleteNotification(notification.id)">Eliminar</button>&ndash;&gt;-->
+<!--    </li>-->
+<!--  </ul>-->
+<!--</ion-content>-->
+
+<ion-content>
+  <div class="header">
+    <button (click)="back()">
+      <ion-icon name="chevron-back-outline"></ion-icon>
+    </button>
+    <h4>Notificaciones</h4>
+  </div>
+  <ion-list>
+    <ion-item *ngFor="let solicitud of receivedRequest">
+      <ion-label class="custom-label">Solicitud de: {{ solicitud.nombre }} ({{ solicitud.id }})</ion-label>
+      <button class="button" (click)="acceptRequest(solicitud.id)">Aceptar</button>
+    </ion-item>
+  </ion-list>
+</ion-content>
+

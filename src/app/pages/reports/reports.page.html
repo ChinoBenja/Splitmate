@@ -1,0 +1,25 @@
+<ion-content [fullscreen]="true">
+  <div class="header">
+    <button (click)="back()">
+      <ion-icon name="chevron-back-outline"></ion-icon>
+    </button>
+    <h4>Reportes</h4>
+  </div>
+
+  <ion-list>
+    <ion-item *ngFor="let grupo of grupos">
+      <ion-avatar>
+        <img alt="Silhouette of a person's head" src="assets/icon/missingpfp-icon.png" />
+      </ion-avatar>
+      <ion-label>{{ grupo.nombre }}</ion-label>
+      <button (click)="generateGroupReport(grupo.id)">
+        <ion-icon name="document-text-outline"></ion-icon>
+      </button>
+    </ion-item>
+  </ion-list>
+
+  <button class="btn" (click)="generateGeneralReport()">
+    Generar reporte general
+  </button>
+  <p>Los reportes se exportan como Excel.</p>
+</ion-content>

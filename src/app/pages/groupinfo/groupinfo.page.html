@@ -1,0 +1,26 @@
+<ion-content [fullscreen]="true">
+  <div class="header">
+    <button (click)="back()">
+      <ion-icon name="chevron-back-outline"></ion-icon>
+    </button>
+    <h4>{{ grupoName }}</h4>
+  </div>
+  <ion-item>
+    <ion-label class="custom-label">Descripcion: {{ grupoDesc }}</ion-label>
+  </ion-item>
+  <ion-item>
+    <ion-label class="custom-label">Meta: {{ grupoMeta }}</ion-label>
+  </ion-item>
+  <ion-item>
+    <ion-label class="custom-label">Recaudado: {{ grupoRecaudado }}</ion-label>
+  </ion-item>
+  <ion-item>
+    <ion-label class="custom-label">Admin: {{ grupoAdmin }}</ion-label>
+  </ion-item>
+  <h4>Miembros</h4>
+  <ion-list>
+    <ion-item *ngFor="let miembro of miembros">
+      <ion-label class="custom-label">{{ miembro }}</ion-label>
+    </ion-item>
+  </ion-list>
+</ion-content>

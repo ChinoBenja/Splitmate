@@ -1,0 +1,29 @@
+<ion-content [fullscreen]="true" class="content-wrapper">
+
+  <div class="header">
+    <button (click)="back()">
+      <ion-icon name="chevron-back-outline"></ion-icon>
+    </button>
+    <button class="group-info" (click)="groupInfo()">
+      <h4>{{ grupo }}</h4>
+    </button>
+  </div>
+
+  <div class="messages-container">
+    <div *ngFor="let mensaje of mensajes" class="mensaje"
+         [ngClass]="{'mio': mensaje.userId === currentUserId, 'recibido': mensaje.userId !== currentUserId}">
+      <strong>{{ mensaje.autor }}:</strong>
+      {{ mensaje.texto }}
+      <span class="fecha">{{ mensaje.fecha | date:'shortTime' }}</span>
+    </div>
+  </div>
+
+  <footer class="footer-input">
+    <ion-item>
+      <ion-input [(ngModel)]="nuevoMensaje" placeholder="Escribe un mensaje..."></ion-input>
+      <ion-button (click)="enviarMensaje()" class="send-button">
+        <ion-icon name="arrow-forward-outline"></ion-icon>
+      </ion-button>
+    </ion-item>
+  </footer>
+</ion-content>

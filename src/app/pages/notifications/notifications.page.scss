@@ -1,0 +1,30 @@
+.header h4 {
+  font-weight: bold;
+  color: #123359;
+  font-size: 20px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.header button {
+  z-index: 2;
+}
+
+.header ion-icon {
+  font-size: 30px;
+  color: #0f3e89;
+}
+
+.button {
+  font-family: 'DM Sans', sans-serif;
+  padding: 9px 15px;
+  background-color: #123359;
+  color: white;
+  border-radius: 5px;
+}
+.custom-label {
+  color: #123359;
+  font-family: 'DM Sans', sans-serif;
+}

@@ -1,0 +1,42 @@
+<ion-content>
+  <div class="header">
+    <button class="back-button" (click)="back()">
+      <ion-icon name="chevron-back-outline"></ion-icon>
+    </button>
+    <h4>Aporte</h4>
+  </div>
+  <div class="register-content">
+    <ion-card>
+      <ion-card-header>
+        <h1>Crear aporte</h1>
+      </ion-card-header>
+      <ion-card-content>
+        <form type="submit">
+          <div class="inputs">
+            <ion-item>
+              <ion-input
+                [(ngModel)]="cantidadAporte"
+                name="cantidadAporte"
+                label="Cantidad del Aporte"
+                labelPlacement="floating"
+                type="number"
+                placeholder="5000"
+              ></ion-input>
+            </ion-item>
+            <ion-item class="add-member">
+              <ion-select [(ngModel)]="grupoSeleccionado" name="grupoSeleccionado" label="Seleccionar" placeholder="Grupos">
+                <ion-select-option *ngFor="let grupo of grupos" [value]="grupo.id">
+                  {{ grupo.nombre }}
+                </ion-select-option>
+              </ion-select>
+
+            </ion-item>
+          </div>
+        </form>
+        <div class="register-container">
+          <button class="main-btn" (click)="donate()">Listo</button>
+        </div>
+      </ion-card-content>
+    </ion-card>
+  </div>
+</ion-content>
